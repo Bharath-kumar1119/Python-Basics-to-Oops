@@ -1,0 +1,15 @@
+2024-09-19 13:40:13-ArthemeticApp-DEBUG-This is add function{a} + {b} = {result}
+2024-09-19 13:40:13-ArthemeticApp-DEBUG-This is add function{a} - {b} = {result}
+2024-09-19 13:40:13-ArthemeticApp-DEBUG-This is add function{a} * {b} = {result}
+2024-09-19 13:40:13-ArthemeticApp-DEBUG-This is add function{a} / {b} = {result}
+2024-09-19 13:40:13-ArthemeticApp-ERROR-Division by Zero is not possible
+2024-09-19 13:40:27-ArthemeticApp-DEBUG-This is add function{a} + {b} = {result}
+2024-09-19 13:40:27-ArthemeticApp-DEBUG-This is add function{a} - {b} = {result}
+2024-09-19 13:40:27-ArthemeticApp-DEBUG-This is add function{a} * {b} = {result}
+2024-09-19 13:40:27-ArthemeticApp-DEBUG-This is add function{a} / {b} = {result}
+2024-09-19 13:40:27-ArthemeticApp-ERROR-Division by Zero is not possible
+2024-09-19 13:45:33-ArthemeticApp-DEBUG-This is add function{a} + {b} = {result}
+2024-09-19 13:45:33-ArthemeticApp-DEBUG-This is add function{a} - {b} = {result}
+2024-09-19 13:45:33-ArthemeticApp-DEBUG-This is add function{a} * {b} = {result}
+2024-09-19 13:45:33-ArthemeticApp-DEBUG-This is add function{a} / {b} = {result}
+2024-09-19 13:45:33-ArthemeticApp-ERROR-Division by Zero is not possible

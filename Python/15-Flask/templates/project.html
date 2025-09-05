@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ 
+    <title>bharath myportifolio</title>
+    <link rel="stylesheet" href = "project.css">
+</head>
+<body>
+     <header><h1>WELCOME TO MY PORTIFOLIO</h1>
+    <div>
+        <a href="#about" ><button class="button">About</button></a>
+        <a href="#skills" ><button class="button">Skills</button></a>
+        <a href="#projects" ><button class="button">Projects</button></a>
+        <a href="#contact" ><button class="button">contact</button></a>
+    </div></header>
+
+    <main>
+          <section id="about"><h1>BHARATH KUMAR</h1>
+                <img src="BP.png" alt="a photo of me" height="300" width="300">
+                <P>i am passionate of web developer in frontend & backend</P>
+                <p>i am currently completing my graduation in <b> parul university</b></p>
+                <p>i am learning my web development skill <strong>CODE WITH SWAROOP VITB</strong></p>
+                <P>you can <a href="#skills"> <strong>click here</strong></a>  to check out my skills in web development</P>
+          </section>
+          <section id="skills">
+                        <h1>MY SKILLS</h1>
+                  <ol>
+        
+                      <li>HTML Basics</li>
+                      <li>CSS Basics</li>
+                      <li>JAVA Basics</li>
+                      <li>JAVASCRIPT Basics</li>
+                  </ol>
+         </section>
+         <section id="projects"> <h1>MY PROJECTS</h1>
+            <table border="2">
+            <tr>
+            <th>Project</th>
+            <th>Description</th>
+            </tr>
+            <tr>
+            <td>Portifolio Website</td>
+            <td>I have built a portifolio website using HTML,CSS&JAVASCRIPT</td>
+            </tr>
+            <tr>
+            <td>Python simple calculator</td>
+            <td>I have built a simple calculator in the course by code with Swaroop</td>
+            </tr></table>
+        </section>
+        <section id="contact">
+            <h1>CONTACT ME</h1>
+            <p>feel free to get in touch with me using the fill form:</p>
+            <form action = "/submit" method="post">
+                <div>
+                 <label for="Name">NAME:</label>
+                 <input type="text" id = "name" name = "name"></div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name = "email">
+            </div>
+        <div>
+                <label for="gender">Gender: </label>
+                <select name="gender" id="gender">
+                    <option value="">Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select><br><br>
+        </div>
+        <div>       
+                <label for="intersets">select your intersets</label>
+                <select name="interests" id="interests">
+                    <option value="Coding">Coding</option>
+                    <option value="Reading">Reading</option>
+                    <option value="other">Other Intersets</option>
+                </select><br></br>
+            </div> 
+        <div>    
+        <label for="bio">bio (upto 200 characters)</label>
+        <input type="text" max.200 id="bio" name="bio">
+        </div>
+        <div>  
+        <input type="submit" class="submit" name = "submit"></input></div> 
+        </form>
+        </section>
+    </main>
+    <a href="">
+    <button class="top">TOP</button>
+    </a>
+    <footer>
+        <p>@copyright 2023</p>
+    </footer>
+    
+</body>
+</html>

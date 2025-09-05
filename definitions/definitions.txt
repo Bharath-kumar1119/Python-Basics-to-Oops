@@ -1,0 +1,5 @@
+OOPS:
+OOPS stands for Object Oriented Programming System.It's a Programming paradigm that revovles around the
+Objects and classes.
+In OOPS, a program is designed as a collection of objects that interact with
+the each other. Each Object represent a real-life entity and has it's own set of attributes and methods.

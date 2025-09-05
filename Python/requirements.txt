@@ -1,0 +1,9 @@
+ipykernel
+numpy
+bs4
+pytube
+flask
+memory_profiler
+streamlit
+#pip install -r requirements.txt
+scikit-learn

@@ -1,0 +1,9 @@
+prefix=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library 
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: OpenSSL
+Description: Secure Sockets Layer and cryptography libraries and tools
+Requires: libssl libcrypto
+Version: 3.3.1 

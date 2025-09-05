@@ -1,0 +1,1 @@
+Folder\example.txt\destination.txtFolder1\example.txt_1\destination.txt_1

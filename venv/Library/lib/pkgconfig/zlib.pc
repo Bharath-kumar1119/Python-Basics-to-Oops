@@ -1,0 +1,13 @@
+prefix=E:/YouTube/Python/venv/Library
+exec_prefix=E:/YouTube/Python/venv/Library
+libdir=E:/YouTube/Python/venv/Library/lib
+sharedlibdir=E:/YouTube/Python/venv/Library/lib
+includedir=E:/YouTube/Python/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

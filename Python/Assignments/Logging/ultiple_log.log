@@ -1,0 +1,20 @@
+2024-09-20 13:58:50,214-multiple_logger-This is a Debug message
+2024-09-20 13:58:50,214-DEBUG-This is a Debug message
+2024-09-20 13:58:50,214-DEBUG-This is a Debug message
+2024-09-20 13:58:50,216-multiple_logger-This is a error mesage
+2024-09-20 13:58:50,216-ERROR-This is a error mesage
+2024-09-20 13:58:50,216-ERROR-This is a error mesage
+2024-09-20 13:58:50,218-multiple_logger-This is Warning message
+2024-09-20 13:58:50,218-WARNING-This is Warning message
+2024-09-20 13:58:50,218-WARNING-This is Warning message
+2024-09-20 13:58:50,220-multiple_logger-this is a info message
+2024-09-20 13:58:50,220-INFO-this is a info message
+2024-09-20 13:58:50,220-INFO-this is a info message
+2024-09-20 13:58:50,222-multiple_logger-This is a Critical message
+2024-09-20 13:58:50,222-CRITICAL-This is a Critical message
+2024-09-20 13:58:50,222-CRITICAL-This is a Critical message
+2024-09-21 14:04:37,771-DEBUG-This is a Debug message
+2024-09-21 14:04:37,772-ERROR-This is a error mesage
+2024-09-21 14:04:37,772-WARNING-This is Warning message
+2024-09-21 14:04:37,773-INFO-this is a info message
+2024-09-21 14:04:37,774-CRITICAL-This is a Critical message

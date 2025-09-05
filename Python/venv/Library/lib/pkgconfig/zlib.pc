@@ -1,0 +1,13 @@
+prefix=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library
+exec_prefix=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library
+libdir=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library/lib
+sharedlibdir=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library/lib
+includedir=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

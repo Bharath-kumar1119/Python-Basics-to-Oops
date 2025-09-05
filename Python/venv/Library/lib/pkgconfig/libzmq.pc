@@ -1,0 +1,12 @@
+prefix=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library
+exec_prefix=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library
+libdir=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library/lib
+includedir=c:/Users/bhara/OneDrive/문서/Udemy_final/venv/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: -lstdc++ 
+Requires.private: 
+Cflags: -I${includedir} 

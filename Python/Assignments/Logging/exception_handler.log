@@ -1,0 +1,51 @@
+exception_logs - 2024-09-21 13:04:33,137 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_4932\1998448234.py", line 14, in except_logs
+    1/0
+ZeroDivisionError: division by zero
+exception_logs - 2024-09-21 13:04:33,137 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_4932\1998448234.py", line 14, in except_logs
+    1/0
+ZeroDivisionError: division by zero
+exception_logs - 2024-09-21 13:04:33,137 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_4932\1998448234.py", line 14, in except_logs
+    1/0
+ZeroDivisionError: division by zero
+exception_logs - 2024-09-21 13:04:33,137 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_4932\1998448234.py", line 14, in except_logs
+    1/0
+ZeroDivisionError: division by zero
+exception_logs - 2024-09-21 13:05:50,541 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_4932\2729671662.py", line 14, in except_logs
+    1/0
+ZeroDivisionError: division by zero
+exception_logs - 2024-09-21 13:05:50,541 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_4932\2729671662.py", line 14, in except_logs
+    1/0
+ZeroDivisionError: division by zero
+exception_logs - 2024-09-21 13:05:50,541 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_4932\2729671662.py", line 14, in except_logs
+    1/0
+ZeroDivisionError: division by zero
+exception_logs - 2024-09-21 13:05:50,541 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_4932\2729671662.py", line 14, in except_logs
+    1/0
+ZeroDivisionError: division by zero
+exception_logs - 2024-09-21 13:05:50,541 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_4932\2729671662.py", line 14, in except_logs
+    1/0
+ZeroDivisionError: division by zero
+exception_logs - 2024-09-21 14:04:37,828 - ERROR- An unexcepted error
+Traceback (most recent call last):
+  File "C:\Users\bhara\AppData\Local\Temp\ipykernel_24036\2729671662.py", line 14, in except_logs
+    1/0
+    ~^~
+ZeroDivisionError: division by zero
